@@ -1,3 +1,5 @@
+
+
 ## 运行本项目
 ```node
 git clone git@github.com:xiaohuwei/Tarodemo.git
@@ -132,7 +134,7 @@ service.interceptors.response.use(
 export default service
 ```
 
-在 `model` 文件夹下面新建文件 `model.js` 写上下面的内容  连接你每个页面的仓库注册到全局
+在 `models` 文件夹下面新建文件 `models.js` 写上下面的内容  连接你每个页面的仓库注册到全局
 
 ```js
 import index from '../pages/index/model';
@@ -342,4 +344,3 @@ npm run dev:weapp
 当你 使用到了 图片这些静态资源的时候 ，需要使用 `import`  的语法引用。
 
 如果你想看完整代码  [移步](https://github.com/xiaohuwei/Tarodemo)
-
